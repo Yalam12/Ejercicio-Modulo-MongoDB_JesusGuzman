@@ -1,0 +1,25 @@
+{
+  "name": "ejercicio-modulo-mongodb_jesusguzman",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yalam12/Ejercicio-Modulo-MongoDB_JesusGuzman.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Yalam12/Ejercicio-Modulo-MongoDB_JesusGuzman/issues"
+  },
+  "homepage": "https://github.com/Yalam12/Ejercicio-Modulo-MongoDB_JesusGuzman#readme",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.20.0"
+  }
+}
